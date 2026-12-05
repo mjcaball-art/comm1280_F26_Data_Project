@@ -20,4 +20,4 @@
     * The life expectancy gap between the US and peer countries grew from about 2 years in 2000 to about 4 years in 2022.
     * Countries where the government pays most healthcare costs live about 8.5 years longer on average.
     * Countries with high insurance coverage live about 8.7 years longer on average.
-  * These are patterns, not proof of cause.
+
