@@ -1,11 +1,16 @@
 ## Blog post an of your data story and creative output for COMM1280 Final Data Project
 
-* This folder should contain the files that contain the outputs of all your data analysis. 
-
-1. You should create an engaging data blog that stands alone (i.e. it doesn't require the reader to look over all your analysis notebooks).
-2. Your creative output that presents you data story/findings in an engaging way. This could be a video, poster, web application, data dashboard, board game, song, etc, etc.
-
-* Update this README file to describe the content.
+1. **data_blog.ipynb** is my data blog. It stands alone, so the reader does not need to open my analysis notebooks. It follows an inverted pyramid structure:
+   - all countries (throughout 2000-2023)
+   - public vs. private payment systems
+   - the US compared with 16 wealthy peer countries
+   - health insurance coverage
+2. **Creative Output.pdf** is my creative output. It is a a one page infographic that presents the main findings in a visual form, centering around the US. The main takeaways are: 
+    - the US spends $12,586 per person, the most of any country, but ranks last in life expectancy among the 25 countries that spend 
+    over $5,000
+   - the life expectancy gap with peer countries doubled from 2.0 to 4.0 years between 2000 and 2022
+   - countries with mostly public healthcare payment have longer life expectancy
+   - the US has the lowest insurance coverage among big spenders (84.0%)
 
 
 
