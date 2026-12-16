@@ -6,8 +6,8 @@
    - the US compared with 16 wealthy peer countries
    - health insurance coverage
 2. **Creative Output.pdf** is my creative output. It is a a one page infographic that presents the main findings in a visual form, centering around the US. The main takeaways are: 
-    - the US spends $12,586 per person, the most of any country, but ranks last in life expectancy among the 25 countries that spend 
-    over $5,000
+    - the US spends $12,586 per person (the most out of any country) but ranks last in life expectancy among the 25 countries that spend 
+    over $5,000. 
    - the life expectancy gap with peer countries doubled from 2.0 to 4.0 years between 2000 and 2022
    - countries with mostly public healthcare payment have longer life expectancy
    - the US has the lowest insurance coverage among big spenders (84.0%)
