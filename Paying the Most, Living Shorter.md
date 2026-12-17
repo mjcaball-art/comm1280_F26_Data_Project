@@ -32,7 +32,7 @@ The analysis follows an "inverted pyramid", moving from the broadest view to the
 
 * [**data**]([https://commjhub.asc.upenn.edu/hub/user-redirect/lab/tree/comm1280_F26/comm1280_F26_Data_Project/data](https://github.com/mjcaball-art/comm1280_F26_Data_Project/tree/1eb2057f0b57653e46527b0d19dc67491aec1be1/data)): Includes my five raw data sets from Our World in Data (health spending, life expectancy, public share of spending, out of pocket share, and insurance coverage).
 * [**data_analysis**](https://commjhub.asc.upenn.edu/hub/user-redirect/lab/tree/comm1280_F26/comm1280_F26_Data_Project/data_analysis](https://github.com/mjcaball-art/comm1280_F26_Data_Project/tree/1eb2057f0b57653e46527b0d19dc67491aec1be1/data_analysis): The analysis notebooks. It is divided into one per topic. Each notebook has its own block of analysis interpretation. They can be read in the numbered order. 
-* [**data_story**](https://github.com/mjcaball-art/comm1280_F26_Data_Project/tree/1eb2057f0b57653e46527b0d19dc67491aec1be1/data_story): My data blog (which can be read as a standalone notebook) and my creative output (an infographic).
+* [**data_story**](https://github.com/mjcaball-art/comm1280_F26_Data_Project/tree/1eb2057f0b57653e46527b0d19dc67491aec1be1/data_story)): My data blog (which can be read as a standalone notebook) and my creative output (an infographic).
 * [**presentations**](https://github.com/mjcaball-art/comm1280_F26_Data_Project/tree/1eb2057f0b57653e46527b0d19dc67491aec1be1/presentations): My initial and progress presentations.
     
 Each folder has its own README with more detail.
