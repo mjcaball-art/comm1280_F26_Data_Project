@@ -1,13 +1,13 @@
 ## Presentations for COMM1280 Final Data Project
 
-* [Initial Presentation COMM 1280.pdf](https://commjhub.asc.upenn.edu/hub/user-redirect/lab/tree/comm1280_F26/comm1280_F26_Data_Project/data_story/Creative%20Output%20.pdf) (5 slides)
+* [Initial Presentation COMM 1280.pdf](https://github.com/mjcaball-art/comm1280_F26_Data_Project/blob/1eb2057f0b57653e46527b0d19dc67491aec1be1/presentations/Initial%20Presentation%20COMM%201280.pdf) (5 slides)
   * Presented in recitation on Friday, Nov 20, 2026.
   * Introduces the project: the research question, hypothesis, and a caution. The caution includes that the data can show correlation, not 
     necessarily proof of cause.
   * Describes the original data plan and four planned analyses.
   * Includes the link to this GitHub repository.
 
-* [Progress Presentation COMM 1280.pdf](https://commjhub.asc.upenn.edu/hub/user-redirect/lab/tree/comm1280_F26/comm1280_F26_Data_Project/presentations/Progress%20Presentation%20COMM%201280%20(1)%20(1).pdf) (10 slides)
+* [Progress Presentation COMM 1280.pdf](https://github.com/mjcaball-art/comm1280_F26_Data_Project/blob/1eb2057f0b57653e46527b0d19dc67491aec1be1/presentations/Progress%20Presentation%20COMM%201280%20(1)%20(1).pdf) (10 slides)
   * Update of the presentation, given on Dec 2, 2026.
   * Repeats the question, hypothesis, original data plan, and planned analyses from the first presentation.
   * includes what changed. I went from 2 datasets to 5, followed a new order (all countries, public vs. private groups, the US, then 
