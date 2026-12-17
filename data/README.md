@@ -6,8 +6,8 @@
 
 ### Folders
 
-* [**raw**](https://commjhub.asc.upenn.edu/hub/user-redirect/lab/tree/comm1280_F26/comm1280_F26_Data_Project/data/clean): The five original files without any changes.
-* [**clean**](https://commjhub.asc.upenn.edu/hub/user-redirect/lab/tree/comm1280_F26/comm1280_F26_Data_Project/data/clean): Merged data (was merged during the data analysis)
+* [**raw**](https://github.com/mjcaball-art/comm1280_F26_Data_Project/tree/1eb2057f0b57653e46527b0d19dc67491aec1be1/data/raw): The five original files without any changes.
+* [**clean**](https://github.com/mjcaball-art/comm1280_F26_Data_Project/tree/1eb2057f0b57653e46527b0d19dc67491aec1be1/data/clean): Merged data (was merged during the data analysis)
 
 ### Files in raw
 * **health_spending_raw.csv**: Current health expenditure per capita, by country and year. This is how much is spent on healthcare per person.
